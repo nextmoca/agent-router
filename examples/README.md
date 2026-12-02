@@ -43,6 +43,11 @@ Runs end to end on kind with a mock LLM.
 
 Shows how to use prompt caching with Claude models to reduce costs and improve performance through provider-agnostic cache control.
 
+### [Next Moca Runtime Defense](./nextmoca-runtime-defense/)
+
+Screens the context of each request, such as tool results, with the Next Moca Runtime Defense
+ext_proc bridge before Agent Router processes it. Runs with `aigw run`.
+
 ### [Monitoring](./monitoring/)
 
 Example setup for comprehensive monitoring and observability with Prometheus and Grafana.
